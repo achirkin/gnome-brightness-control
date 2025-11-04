@@ -39,3 +39,11 @@ dconf read /org/gnome/shell/extensions/brightness-control/saved-brightness
 - On enable: loads and applies saved brightness
 - On change: automatically saves to GSettings via signal monitoring
 - On next session: brightness is restored automatically
+
+## Installation
+
+### From Source
+
+```bash
+cp -r brightness-control ~/.local/share/gnome-shell/extensions/brightness-control@local
+```
