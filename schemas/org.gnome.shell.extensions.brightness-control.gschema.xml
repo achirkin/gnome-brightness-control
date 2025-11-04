@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.brightness-control" path="/org/gnome/shell/extensions/brightness-control/">
+    <key name="saved-brightness" type="d">
+      <default>0.5</default>
+      <summary>Saved brightness value</summary>
+    </key>
+  </schema>
+</schemalist>
+

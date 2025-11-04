@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "name": "Brightness Control DBus",
+  "description": "Exposes brightness control via DBus",
+  "uuid": "brightness-control@local",
+  "shell-version": ["49"]
+}
