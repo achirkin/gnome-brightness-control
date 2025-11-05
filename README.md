@@ -45,5 +45,8 @@ dconf read /org/gnome/shell/extensions/brightness-control/saved-brightness
 ### From Source
 
 ```bash
-cp -r brightness-control ~/.local/share/gnome-shell/extensions/brightness-control@local
+git clone https://github.com/achirkin/gnome-brightness-control.git
+cp -r gnome-brightness-control ~/.local/share/gnome-shell/extensions/brightness-control@achirkin.noreply.users.github.com
+# <<<restart the gnome session or reload extensions>>>
+gnome-extensions enable brightness-control@achirkin.noreply.users.github.com
 ```
