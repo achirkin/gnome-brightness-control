@@ -3,7 +3,7 @@
   "name": "Brightness Control DBus",
   "description": "Exposes brightness control via DBus and persists brightness across sessions",
   "uuid": "brightness-control@achirkin.noreply.users.github.com",
-  "shell-version": ["49"],
+  "shell-version": ["49", "50"],
   "version": 1,
   "url": "https://github.com/achirkin/gnome-brightness-control"
 }
